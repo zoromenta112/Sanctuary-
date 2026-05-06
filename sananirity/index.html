@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magical Pet Sanctuary Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Magical Pet Sanctuary Manager</h1>
+      <p class="subtitle">Take care of dragons, unicorns, phoenixes, fairies, and griffins.</p>
+      <button id="toggleFormBtn" class="btn-primary">Adopt New Pet</button>
+    </header>
+
+    <section id="formSection" class="form-section hidden" aria-label="Adopt a new magical pet">
+      <h2>Adopt a Magical Pet</h2>
+      <form id="petForm">
+        <label for="petName">Pet Name</label>
+        <input id="petName" name="name" type="text" placeholder="e.g. Sparkle" required>
+
+        <label for="petType">Pet Type</label>
+        <select id="petType" name="type" required>
+          <option value="">Choose type</option>
+          <option value="Dragon 🐉">Dragon 🐉</option>
+          <option value="Unicorn 🦄">Unicorn 🦄</option>
+          <option value="Phoenix 🔥">Phoenix 🔥</option>
+          <option value="Fairy 🧚">Fairy 🧚</option>
+          <option value="Griffin 🦅">Griffin 🦅</option>
+        </select>
+
+        <label for="petColor">Color</label>
+        <input id="petColor" name="color" type="text" placeholder="e.g. Rainbow" required>
+
+        <label for="petDescription">Description</label>
+        <textarea id="petDescription" name="description" rows="3" placeholder="Write a short magical sentence..." required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Save Pet</button>
+          <button type="button" id="cancelFormBtn" class="btn-secondary">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="section-title">Sanctuary Pets</h2>
+      <p id="statusMessage" class="status-message">Loading magical pets...</p>
+      <div id="petsGrid" class="pets-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

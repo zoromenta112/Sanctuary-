@@ -1,0 +1,172 @@
+:root {
+  --bg-start: #fff6fb;
+  --bg-end: #f1fbff;
+  --card-bg: #ffffff;
+  --accent: #b26dff;
+  --accent-dark: #8c45de;
+  --danger: #ff6b8a;
+  --text: #2f2a3d;
+  --muted: #6a6680;
+  --shadow: 0 10px 24px rgba(137, 111, 182, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1080px, 92%);
+  margin: 0 auto;
+  padding: 28px 0 44px;
+}
+
+.hero {
+  background: #ffffffd8;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-release {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(178, 109, 255, 0.32);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: #ece9f8;
+  color: #4f4a66;
+}
+
+.btn-secondary:hover,
+.btn-release:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.form-section {
+  background: #ffffffdb;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+.hidden {
+  display: none;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #ddd6f2;
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.section-title {
+  margin-bottom: 8px;
+}
+
+.status-message {
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.pet-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+  border: 1px solid #eee8ff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pet-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 26px rgba(137, 111, 182, 0.24);
+}
+
+.pet-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+}
+
+.pet-meta {
+  margin: 0 0 8px;
+  color: #4e4764;
+}
+
+.pet-description {
+  margin: 0 0 12px;
+  color: #5f5877;
+  line-height: 1.35;
+}
+
+.btn-release {
+  background: var(--danger);
+  color: #fff;
+  width: 100%;
+}
